@@ -1,3 +1,3 @@
-# Anchorageéé eeeh/+-%yahoo
+# Anchorage
 
 ## Anchorage
